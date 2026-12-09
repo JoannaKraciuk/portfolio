@@ -1,62 +1,51 @@
-# 📗Portfolio
-My Tester's Portfolio
-# 📖About me
-My name is Joanna Kraciuk. I am master of two performed art and master of music art specialities - Conducting and Eurhytmics.  I graduated from Music Academy in Katowice, Poland. Recently I have started to interest of software testing. My goal is to develop testing knowledge and technical skills. On this site I would like to share my all gained experience from personal studies and researches.
-# 🛠️ Tools
-* Redmine, Trello, Jira - Issue tracking and project management tool for developers
-* MySQL
-* Postman
-* TestLink
-* Selenium
-* Git
-# 👩‍💻 Tech skills
-* Creating test case
-* Creating scenarios
-* Reporting bugs
-* Knowledge ISTQB FL
-* SQL
-* SCRUM
-* Python - in progress
-# 🥇 Certificates
-* Certyfikat ECCC "Testowanie oprogramowania"
-* Certyfikat ECCC "Kompetencje cyfrowe DigComp"
-* "Kurs Git dla początkujących" Udemy
-* "Podstawy SCRUM, Agile, Teoria, Praktyka, Certyfikacja" Udemy
-# 🖋️Courses
-* "100 Days of Code: The Complete Python Pro Bootcamp for 2023" - w trakcie
-* Kurs Selenium Python od podstaw
-* Testowanie oprogramowania i rozwój kompetencji cyfrowych DIGCOMP luty-czerwiec 2022
-* uTest Academy
-* "Testowanie Rest Api - wprowadzenie" Akademia QA
-* "Bazy danych MySQL" Mirosław Zelent
-* "Dokumentacja testowa w TestLink" www.wyszkolewas.com.pl
-# 📚 Books
-* Radosław Smiglin "Zawód tester"
-* Karolina Zmitrowicz "Tester oprogramowania"
-# 💻 Groups on Facebook
-* Tester oprogramowania - wsparcie na starcie
-* Testowanie oprogramowania
-* Praca w IT dla Stażystów i Juniorów (IT Jobs for Intern/Junior) POLSKA
-* Bazy danych i SQL dla początkujących
-* Zdobywamy pierwszą pracę w IT
-# 💭 Recomended blogs
-* testerzy.pl
-* testuj.pl - Test, Bugs & Rock'n'Roll
-* remigiuszbednarczyk.pl
-* Testelka.pl
-* podcasttestowanie.pl
-* @PoSzklanieINaTestowanie
-# 👍Webinars
-* UX/UI Design SDAcademy
-* Playwright w pigułce - Przemysław Paczoski CanTestIT
-* Szkolenia dla QA Adam Gola - "O dostępności" 
-# 📑My Test Documentation
-* Exploratory testing of application skleptest.pl: [Exploratory testing](https://github.com/JoannaKraciuk/portfolio/blob/main/Testy%20eksploracyjne.md)
-* Test Cases skleptest.pl: [Test Cases](https://docs.google.com/spreadsheets/d/18LNV4K60lHPjdTnxc1YdKW5gzbNm79sAi122oPcoBng/edit?usp=sharing)
-* Bug report skleptest.pl: [Bug report in Jira](https://github.com/JoannaKraciuk/portfolio/blob/bfa447dfa438406d43a2f7f640012e941b7086e4/Bug%20report.md)
-* Test scenario and bug reports https://drive.google.com/drive/folders/1Jzx7RyQDDpETEfMKb-nzECp3zHwMXjhk?usp=sharing
-* Bug reports  https://drive.google.com/drive/folders/1lVQGlDuNAoRI2HzJ7y8nn48m25Dir4Wj?usp=sharin
-* Test reports https://drive.google.com/drive/folders/1DhJCQdj8xPyGIIhHHBB3gCwsU3EkDAB-?usp=sharing
-* Dare IT Challenge Automation Tests + Python ➡️[Link to repository](https://github.com/JoannaKraciuk/Challenge_portfolio_joanna.git)
-* Robot Framework repository ➡️[Link to repository](https://github.com/JoannaKraciuk/panelscout_robotframework.git)
+# Joanna Kraciuk | QA Automation & Accessibility
 
+I'm a QA Automation Engineer with experience in web application testing, Playwright and Python test automation, REST API testing, and digital accessibility. I combine a hands-on QA background with an interest in designing and building practical digital products using AI-assisted development tools.
+
+This repository documents some of my earlier manual testing work. For more recent technical projects, see the links below.
+
+## What I work with
+
+- **Test automation:** Python, Playwright, Pytest, Page Object Model, E2E and regression testing, Allure
+- **API & data:** REST API, Postman, Swagger, SQL / MySQL
+- **Accessibility:** WCAG 2.1 / 2.2, keyboard testing, NVDA, accessibility testing of web applications and documents
+- **QA practices:** test design, exploratory testing, defect reporting, risk analysis, collaboration with development teams
+- **AI quality:** manual testing of LLM chatbot responses, source consistency, links, conversational context and model comparisons
+- **AI-assisted product development:** defining requirements, prototyping, iterative testing and refining applications
+
+## Featured projects
+
+### [Playwright Python – DoTestHere](https://github.com/JoannaKraciuk/playwright-python-dotesthere)
+Python + Playwright + Pytest test automation project, including Page Object Model, API tests, Allure reporting and GitHub Actions CI.
+
+### [ClearSite – Accessibility Analysis & Reporting](https://www.clearsite.pl/)
+An independently developed accessibility assessment service. The public website presents the service and includes a live Stripe payment integration. Accessibility scans and PDF/XLSX reports are prepared using a local tool, with results reviewed and delivered manually rather than through an automated self-service workflow. The website's search visibility is monitored using Google Search Console.
+
+### [Job Offer Tracker](https://github.com/JoannaKraciuk/job-offer-analyzer)
+A local application built with Python, Streamlit and Excel to collect, organise and review job offers, including duplicate detection, change history and a dashboard. Developed iteratively with AI assistance.
+
+### [WCAG & Co.](https://github.com/JoannaKraciuk/test-wcag)
+An educational website with deliberately introduced accessibility issues for testing and learning.
+
+### [Świąteczna Misja Dostępności – Live Demo](https://swiateczna-misja.netlify.app)
+An interactive educational experience featuring five practical accessibility challenges. Designed and tested with accessibility in mind, including NVDA checks, and published as part of the 2026 Accessibility Advent Calendar.
+
+## Manual testing portfolio (earlier work)
+
+The materials below document my early QA learning and practice. I keep them here as examples of my testing documentation and professional development.
+
+- [Exploratory testing report](./Testy%20eksploracyjne.md)
+- [Bug report](./Bug%20report.md)
+- [Test cases](./Test%20Cases.md)
+- [Dare IT automation challenge](https://github.com/JoannaKraciuk/Challenge_portfolio_joanna)
+- [Robot Framework practice project](https://github.com/JoannaKraciuk/panelscout_robotframework)
+
+## Background
+
+Before moving into software quality assurance, I worked in music education. That experience continues to influence how I approach communication, learning design and creative problem-solving.
+
+## Contact
+
+- [GitHub profile](https://github.com/JoannaKraciuk)
+
+*Some commercial and personal product projects have private source repositories. Public demos or product pages are shared where appropriate.*
