@@ -47,5 +47,6 @@ Before moving into software quality assurance, I worked in music education. That
 ## Contact
 
 - [GitHub profile](https://github.com/JoannaKraciuk)
+- [LinkedIn profile](https://www.linkedin.com/in/joannakraciuk)
 
 *Some commercial and personal product projects have private source repositories. Public demos or product pages are shared where appropriate.*
