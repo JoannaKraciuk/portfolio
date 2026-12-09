@@ -18,6 +18,9 @@ This repository documents some of my earlier manual testing work. For more recen
 ### [Playwright Python – DoTestHere](https://github.com/JoannaKraciuk/playwright-python-dotesthere)
 Python + Playwright + Pytest test automation project, including Page Object Model, API tests, Allure reporting and GitHub Actions CI.
 
+### [ClearSite – Accessibility Analysis & Reporting](https://www.clearsite.pl/)
+An independently developed accessibility assessment service. The public website presents the service and includes a live Stripe payment integration. Accessibility scans and PDF/XLSX reports are prepared using a local tool, with results reviewed and delivered manually rather than through an automated self-service workflow. The website's search visibility is monitored using Google Search Console.
+
 ### [Job Offer Tracker](https://github.com/JoannaKraciuk/job-offer-analyzer)
 A local application built with Python, Streamlit and Excel to collect, organise and review job offers, including duplicate detection, change history and a dashboard. Developed iteratively with AI assistance.
 
